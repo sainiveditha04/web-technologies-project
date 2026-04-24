@@ -1,0 +1,10 @@
+0:0:0:0:0:0:0:1 - - [17/Apr/2026:23:25:35 +0530] "GET /BharatDarshan HTTP/1.1" 302 - http-bio-8080-exec-1 0
+0:0:0:0:0:0:0:1 - - [17/Apr/2026:23:25:35 +0530] "GET /BharatDarshan/ HTTP/1.1" 200 12151 http-bio-8080-exec-3 96
+0:0:0:0:0:0:0:1 - - [17/Apr/2026:23:25:35 +0530] "GET /BharatDarshan/css/home.css HTTP/1.1" 304 - http-bio-8080-exec-2 14
+0:0:0:0:0:0:0:1 - - [17/Apr/2026:23:25:35 +0530] "GET /BharatDarshan/css/main.css HTTP/1.1" 304 - http-bio-8080-exec-4 12
+0:0:0:0:0:0:0:1 - - [17/Apr/2026:23:25:35 +0530] "GET /BharatDarshan/js/main.js HTTP/1.1" 304 - http-bio-8080-exec-5 9
+0:0:0:0:0:0:0:1 - - [17/Apr/2026:23:25:36 +0530] "GET /favicon.ico HTTP/1.1" 404 - http-bio-8080-exec-8 0
+0:0:0:0:0:0:0:1 - - [17/Apr/2026:23:27:18 +0530] "GET /BharatDarshan/category?type=temples HTTP/1.1" 200 13011 http-bio-8080-exec-10 180
+0:0:0:0:0:0:0:1 - - [17/Apr/2026:23:27:18 +0530] "GET /BharatDarshan/css/pages.css HTTP/1.1" 304 - http-bio-8080-exec-10 11
+0:0:0:0:0:0:0:1 - - [17/Apr/2026:23:27:22 +0530] "GET /BharatDarshan/details?id=jagannath-puri HTTP/1.1" 200 16714 http-bio-8080-exec-10 82
+0:0:0:0:0:0:0:1 - - [17/Apr/2026:23:27:22 +0530] "GET /BharatDarshan/css/details.css HTTP/1.1" 304 - http-bio-8080-exec-10 15
